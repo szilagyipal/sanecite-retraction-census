@@ -461,3 +461,5 @@ beb1c8bd0432e055926ebe0b019a0e64ea08da81f61b74f1a2923f94ed4c2af5  ./README.md
 # 2026-11-21T15:47Z phase1 lookup: each DOI batch is asked twice (is_retracted true, false) because OpenAlex now leaves pulled works out of plain lists (21 Nov 2026)
 e60d6e13ef7046339773c11f911af7b144ac36da29be2e9c7078c28ee568e420  ./phase1/02_openalex.py
 a49542344982d9fa4ac50bf58e48f108ddac9a5f1976327902fea10339eede6c  ./phase1/README.md
+# 2026-12-22T21:58Z docs: flags/CONSUMING.md consumer example
+19987cd1d388687db9403d8e3569db642ddfc60e513d21edd4db29e0fe9b261f  ./flags/CONSUMING.md
